@@ -1560,11 +1560,15 @@ footer h2 {
         width: 100%;
         flex-direction: column;
         align-items: center;
+        padding-top: 40px;
+    }
+    .propos_deco img {
+        display: none;
     }
 
     .à_propos .à_propos_titre h2 {
-        margin-top: 25px;
-        font-size: 30px;
+        margin-top: 0px;
+        font-size: 35px;
         align-items: center;
         margin-bottom: 0px;
     }
@@ -1590,30 +1594,31 @@ footer h2 {
         align-items: flex-start;
     }
     .à_propos .à_propos_titre h2{
-        margin-left: 5vh;
+        margin-left: 3vh;
     }
     .entête_équipe .équipe_titre h1{
         margin-top: 25px;
-            font-size: 25px;
+            font-size: 34px;
     }
     .entête_équipe .phrases_équipe p{
-        font-size: 15px;
+        font-size: 18px;
     }
     .photos_équipe {
          flex-direction: column;
     }
     /*Débouchés*/
     .débouchés {
-        height: 50vh;
+        height: 70vh;
     }
     .débouchés .débouchés_right img{
         display: none;
     }
     .débouchés .apercu h1 {
-        font-size: 7vw;
+        font-size: 35px;
+        white-space: initial;
     }
     .débouchés .apercu p{
-        font-size: 3vw;
+        font-size: 4vw;
     }
     .débouchés .apercu > *{
     max-width: 412px;
